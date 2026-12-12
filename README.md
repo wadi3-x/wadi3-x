@@ -14,6 +14,7 @@
 
 Je suis passionné par le développement web et je construis des projets concrets pour progresser : applications de gestion, sites vitrines, dashboards et boutiques en ligne.
 
+- 📍 Basé à **Safi, Maroc**
 - 🔭 Je travaille actuellement sur **FloraDesk**, une application de gestion de plantes
 - 🌱 J'apprends en continu le **JavaScript** et les bonnes pratiques du front-end
 - 🎯 Mon objectif : écrire du code clair, structuré et maintenable
@@ -66,7 +67,13 @@ Je suis passionné par le développement web et je construis des projets concret
 
 ## 📫 Me contacter
 
+[![GitHub](https://img.shields.io/badge/GitHub-wadi3--x-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/wadi3-x)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wadie_El_Yatime-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wadie-el-yatime-1ba75a452/)
+[![Email](https://img.shields.io/badge/Email-wadiew906%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:wadiew906@gmail.com)
+
 - GitHub : [@wadi3-x](https://github.com/wadi3-x)
+- LinkedIn : [wadie-el-yatime-1ba75a452](https://www.linkedin.com/in/wadie-el-yatime-1ba75a452/)
+- Email : [wadiew906@gmail.com](mailto:wadiew906@gmail.com)
 
 <div align="center">
 
