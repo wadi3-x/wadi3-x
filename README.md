@@ -1,8 +1,20 @@
 <div align="center">
 
-# Salut, moi c'est Wadie 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C9A7&height=220&section=header&text=Wadie%20El%20Yatime&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=D%C3%A9veloppeur%20web%20front-end&descAlignY=60&descSize=20&animation=fadeIn" alt="Bannière animée" width="100%" />
 
-**Développeur web front-end** — j'aime transformer des idées en interfaces simples, propres et agréables à utiliser.
+<a href="https://github.com/wadi3-x">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=650&lines=Je+cr%C3%A9e+des+interfaces+web+modernes;HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript;Toujours+en+train+d%27apprendre+%F0%9F%9A%80" alt="Animation de texte" />
+</a>
+
+</div>
+
+<p align="center">
+  <strong>Salut, moi c'est Wadie 👋</strong><br />
+  Développeur web front-end basé à <strong>Safi, Maroc</strong>.<br />
+  J'aime transformer des idées en interfaces simples, propres et agréables à utiliser.
+</p>
+
+<div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-wadi3--x-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wadi3-x)
 
