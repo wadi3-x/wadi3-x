@@ -16,6 +16,7 @@
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Mes_projets-00C9A7?style=for-the-badge&logo=googlechrome&logoColor=white)](http://localhost:8000/#projets)
 [![GitHub](https://img.shields.io/badge/GitHub-wadi3--x-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wadi3-x)
 
 </div>
@@ -79,10 +80,12 @@ Je suis passionné par le développement web et je construis des projets concret
 
 ## 📫 Me contacter
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-wadi3--x.github.io-00C9A7?style=flat-square&logo=vercel&logoColor=white)](https://wadi3-x.github.io/portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-wadi3--x-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/wadi3-x)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Wadie_El_Yatime-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wadie-el-yatime-1ba75a452/)
 [![Email](https://img.shields.io/badge/Email-wadiew906%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:wadiew906@gmail.com)
 
+- Portfolio : [wadi3-x.github.io/portfolio](https://wadi3-x.github.io/portfolio/)
 - GitHub : [@wadi3-x](https://github.com/wadi3-x)
 - LinkedIn : [wadie-el-yatime-1ba75a452](https://www.linkedin.com/in/wadie-el-yatime-1ba75a452/)
 - Email : [wadiew906@gmail.com](mailto:wadiew906@gmail.com)
